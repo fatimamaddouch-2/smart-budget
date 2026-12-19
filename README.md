@@ -3,5 +3,5 @@
 Application mobile de gestion de budget mensuel (React Native, Expo, TypeScript) connectée à une API REST Node.js.
 ## Contributions
 
-fatimamaddouch: Initial contribution.
-fatimamaddouch-2: Contribution au projet (UI / tests / documentation).
+_fatimamaddouch: Initial contribution.
+_fatimamaddouch-2: Contribution au projet (UI / tests / documentation).
