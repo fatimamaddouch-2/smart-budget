@@ -4,3 +4,4 @@ Application mobile de gestion de budget mensuel (React Native, Expo, TypeScript)
 ## Contributions
 
 fatimamaddouch: Initial contribution.
+fatimamaddouch-2: Contribution au projet (UI / tests / documentation).
